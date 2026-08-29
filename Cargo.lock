@@ -133,6 +133,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "rowed"
+version = "1.0.0"
+dependencies = [
+ "rusqlite",
+]
+
+[[package]]
 name = "rsqlite-vfs"
 version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -174,13 +181,6 @@ name = "smallvec"
 version = "1.15.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8ed6a63f02c8539c91a8685a86f4099661ba3da017932f6ebbea6de3f0fa7c90"
-
-[[package]]
-name = "sqled"
-version = "1.0.0"
-dependencies = [
- "rusqlite",
-]
 
 [[package]]
 name = "sqlite-wasm-rs"

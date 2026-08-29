@@ -10,12 +10,28 @@
 - **CSV**: експорт таблиці у CSV та імпорт з CSV із зіставленням заголовків до стовпців за назвою
 - **Довільний SQL**: `SELECT`/`PRAGMA` виводяться таблицею, інші запити виконуються напряму
 
+
+
 # Встановлення
 ```bash
 git clone https://github.com/Undercat037/rowed.git
 cd rowed
 cargo build --release && sudo cp -r target/release/rowed /bin/rowed
 ```
+<details>
+<summary><h3>Arch(AUR)</h3></summary>
+
+### AUR
+```bash
+paru -S rowed
+```
+### Makepkg
+```bash
+git clone https://aur.archlinux.org/rowed.git
+cd rowed
+makepkg -si
+```
+</details>
 
 # Використання
 ```bash
