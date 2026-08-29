@@ -1,0 +1,11 @@
+[package]
+name = "db-editor"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+rusqlite = { version = "0.40.1", features = ["bundled"] }
+
+[profile.release]
+opt-level = 3
+lto = true
