@@ -19,9 +19,9 @@ cd rowed
 cargo build --release && sudo cp -r target/release/rowed /bin/rowed
 ```
 <details>
-<summary><h3>Arch(AUR)</h3></summary>
+<summary><h3>Arch (AUR)</h3></summary>
 
-### AUR
+### AUR (через aura-emerge)
 ```bash
 emerge -av --aur rowed
 ```
