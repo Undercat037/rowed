@@ -12,7 +12,7 @@
 
 # Встановлення
 ```bash
-git clone https://github.com/Undercat037/db-editor.git
+git clone https://github.com/Undercat037/sqled.git
 cd sqled
 cargo build --release && sudo cp -r target/release/sqled /bin/sqled
 ```
