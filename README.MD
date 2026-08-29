@@ -1,4 +1,4 @@
-# db-editor - простий інтерактивний редактор SQLite баз даних
+# sqled - простий інтерактивний редактор SQLite баз даних
 
 Консольна утиліта для роботи з SQLite без написання SQL (хоча й довільний SQL теж підтримується). Якщо файл бази не існує - створюється новий.
 
@@ -13,13 +13,13 @@
 # Встановлення
 ```bash
 git clone https://github.com/Undercat037/db-editor.git
-cd db-editor
-cargo build --release && sudo cp -r target/release/db-editor /bin/db-editor
+cd sqled
+cargo build --release && sudo cp -r target/release/sqled /bin/sqled
 ```
 
 # Використання
 ```bash
-db-editor --db file-name.db
+sqled --db file-name.db
 ```
 
 Далі - інтерактивне меню:
