@@ -1,4 +1,4 @@
-# sqled - простий інтерактивний редактор SQLite баз даних
+# rowed - простий інтерактивний редактор SQLite баз даних
 
 Консольна утиліта для роботи з SQLite без написання SQL (хоча й довільний SQL теж підтримується). Якщо файл бази не існує - створюється новий.
 
@@ -12,14 +12,14 @@
 
 # Встановлення
 ```bash
-git clone https://github.com/Undercat037/sqled.git
-cd sqled
-cargo build --release && sudo cp -r target/release/sqled /bin/sqled
+git clone https://github.com/Undercat037/rowed.git
+cd rowed
+cargo build --release && sudo cp -r target/release/rowed /bin/rowed
 ```
 
 # Використання
 ```bash
-sqled --db file-name.db
+rowed --db file-name.db
 ```
 
 Далі - інтерактивне меню:
