@@ -23,7 +23,7 @@ cargo build --release && sudo cp -r target/release/rowed /bin/rowed
 
 ### AUR
 ```bash
-paru -S rowed
+emerge -av --aur rowed
 ```
 ### Makepkg
 ```bash
