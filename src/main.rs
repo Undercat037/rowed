@@ -17,7 +17,7 @@ fn main() -> Result<()> {
 
     let path = Path::new(&db_path);
     if path.is_dir() {
-        eprintln!("Помилка: '{}' — це директорія, а не файл бази даних", db_path);
+        eprintln!("Помилка: '{}' - це директорія, а не файл бази даних", db_path);
         std::process::exit(1);
     }
     if let Some(parent) = path.parent() {
@@ -32,7 +32,7 @@ fn main() -> Result<()> {
     if existed {
         println!("База даних: {}", db_path);
     } else {
-        println!("Файл '{}' не знайдено — створено нову базу даних.", db_path);
+        println!("Файл '{}' не знайдено - створено нову базу даних.", db_path);
     }
 
     loop {
@@ -340,7 +340,7 @@ fn edit_column(conn: &Connection, table: &str) -> Result<()> {
     };
 
     println!(
-        "Редагування стовпця '{}'. Enter — залишити без змін.",
+        "Редагування стовпця '{}'. Enter - залишити без змін.",
         cols[idx].name
     );
 
@@ -352,7 +352,7 @@ fn edit_column(conn: &Connection, table: &str) -> Result<()> {
     };
 
     let notnull_in = prompt(&format!(
-        "NOT NULL зараз: {} — змінити? (y/n, Enter - не змінювати): ",
+        "NOT NULL зараз: {} - змінити? (y/n, Enter - не змінювати): ",
         if cols[idx].notnull { "так" } else { "ні" }
     ));
     let new_notnull = match notnull_in.to_lowercase().as_str() {
@@ -362,7 +362,7 @@ fn edit_column(conn: &Connection, table: &str) -> Result<()> {
     };
 
     let dflt_prompt = format!(
-        "DEFAULT зараз: {} — нове значення (Enter - не змінювати, 'null' - прибрати): ",
+        "DEFAULT зараз: {} - нове значення (Enter - не змінювати, 'null' - прибрати): ",
         cols[idx].dflt.clone().unwrap_or_else(|| "немає".to_string())
     );
     let dflt_in = prompt(&dflt_prompt);
@@ -375,7 +375,7 @@ fn edit_column(conn: &Connection, table: &str) -> Result<()> {
     };
 
     let pk_in = prompt(&format!(
-        "PK зараз: {} — зробити цей стовпець єдиним PRIMARY KEY? (y/n, Enter - не змінювати): ",
+        "PK зараз: {} - зробити цей стовпець єдиним PRIMARY KEY? (y/n, Enter - не змінювати): ",
         if cols[idx].pk { "так" } else { "ні" }
     ));
     let make_pk = match pk_in.to_lowercase().as_str() {
@@ -442,7 +442,7 @@ fn edit_column(conn: &Connection, table: &str) -> Result<()> {
     println!(
         "\nУВАГА: SQLite не підтримує пряму зміну стовпців. Таблицю буде пересоздано\n\
          (нова схема, копіювання даних, заміна старої таблиці). Складені PRIMARY KEY,\n\
-         UNIQUE, CHECK та зовнішні ключі, якщо вони були задані вручну через SQL, не збережуться —\n\
+         UNIQUE, CHECK та зовнішні ключі, якщо вони були задані вручну через SQL, не збережуться -\n\
          лише те, що видно у стовпцях (TYPE, NOT NULL, PK, DEFAULT)."
     );
     let confirm = prompt("Продовжити? (y/N): ");
@@ -690,7 +690,7 @@ fn export_csv(conn: &Connection, table: &str) -> Result<()> {
     let file_name = if file_in.is_empty() { default_name } else { file_in };
 
     if Path::new(&file_name).is_dir() {
-        println!("Помилка: '{}' — це директорія", file_name);
+        println!("Помилка: '{}' - це директорія", file_name);
         return Ok(());
     }
 
